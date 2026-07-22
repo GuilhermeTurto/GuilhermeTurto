@@ -1,46 +1,122 @@
-Olá! Sou Guilherme Turto, desenvolvedor especializado em automação de processos com Python e criação de soluções digitais inteligentes.
-Tenho experiência em Selenium, FastAPI, automações RPA, bancos de dados SQLite/PostgreSQL e criação de SaaS para freelancers e empresas.
-Atualmente trabalho CLT e dedico meu tempo livre a projetos pessoais e freelance.
+# Olá, eu sou Guilherme Turto
 
-💡 Meu objetivo é ajudar empresas e pessoas a economizarem tempo através da automação de tarefas repetitivas.
+**Founder & Software Engineer na DevTurto**
 
-🚀 Tecnologias que uso
+Desenvolvedor especializado em **automação de processos, sistemas web, integrações e soluções SaaS**. Transformo processos manuais e repetitivos em aplicações que reduzem custos, aumentam a produtividade e melhoram a gestão das empresas.
 
-🐍 Python (Selenium, FastAPI, PyAutoGUI, Requests, Pandas)
+Atuo no desenvolvimento de soluções utilizando **Python, React, TypeScript, Node.js, PostgreSQL, Supabase e APIs REST**, desde automações RPA até plataformas completas para atendimento e gestão empresarial.
 
-🧩 Banco de Dados: SQLite | PostgreSQL
+---
 
-🌐 Frontend: HTML | CSS | JavaScript (básico)
+## 🚀 Projeto principal
 
-⚙️ Ferramentas: Git | GitHub | VSCode | Notion | Figma
+### NexTurto — Gestão inteligente de atendimentos e conformidade
 
-📂 Projetos em destaque
+O **NexTurto** é uma plataforma SaaS desenvolvida para centralizar atendimentos, organizar contatos, gerenciar equipes e tornar a comunicação empresarial mais segura e eficiente.
 
-🔹 Automação TJMG com Selenium
+Principais funcionalidades:
 
-Automação completa para geração de guias judiciais com captcha resolvido via API, extração de PDF e envio em Base64.
-Stack: Python, Selenium, PyMuPDF, API REST
-🧩 Projeto real aplicado em ambiente judicial automatizado.
+* Inbox centralizado para atendimento
+* Gestão de contatos, etiquetas e conversas
+* Distribuição e atribuição de atendimentos
+* Controle de acesso por empresa e usuário
+* Campanhas e gerenciamento de mensagens
+* Dashboard com indicadores de atendimento
+* CRM e acompanhamento de oportunidades
+* Integração com a API oficial da Meta
+* Suporte a WhatsApp, Instagram e Facebook
+* Auditoria, consentimentos e recursos de conformidade
+* Arquitetura multiempresa com isolamento de dados
 
-🔹 Gerador de Guias do Banco do Brasil
+**Tecnologias utilizadas:**
 
-Script que coleta dados de uma planilha, gera guias via Selenium e envia PDFs via API com tratamento de erros e logs.
-Stack: Python, Selenium, Logging, Excel, PDF
+`React` `TypeScript` `Tailwind CSS` `Node.js` `Express` `PostgreSQL` `Supabase` `Meta Graph API` `Vercel` `Render`
 
-🔹 Painel de Estudos para Concursos
+> Projeto desenvolvido do planejamento à implementação, incluindo arquitetura, banco de dados, backend, frontend, integrações, segurança e infraestrutura.
 
-App desktop com Tkinter + SQLite para controle de estudos, estatísticas e gráficos com Matplotlib.
-Stack: Python, Tkinter, SQLite, Matplotlib
+---
 
-🧭 Objetivos atuais
+## 🛠️ Tecnologias
 
-📘 Aprimorar meus conhecimentos em backend com FastAPI e automação de tarefas corporativas.
-🌍 Desenvolver projetos SaaS para o mercado internacional.
+### Backend e automações
 
-📫 Contato 14-996781303 
+`Python` `FastAPI` `Node.js` `Express` `Selenium` `PyAutoGUI` `Requests` `Pandas`
 
-💼 LinkedIn https://www.linkedin.com/in/guilherme-turto
+### Frontend
 
-🌐 Portfólio https://devturtoportifolio.netlify.app/
+`React` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS`
 
-📧 devturto@gmail.com
+### Banco de dados
+
+`PostgreSQL` `Supabase` `SQLite`
+
+### Integrações e infraestrutura
+
+`REST APIs` `Meta Graph API` `Webhooks` `JWT` `Vercel` `Render`
+
+### Ferramentas
+
+`Git` `GitHub` `VS Code` `Docker` `Figma` `Notion`
+
+---
+
+## 📂 Outros projetos
+
+### ⚖️ Automação de guias judiciais — TJMG
+
+Automação desenvolvida para geração de guias judiciais, incluindo preenchimento de formulários, resolução de captcha por API, extração de documentos PDF e envio dos arquivos em Base64.
+
+**Stack:** `Python` `Selenium` `PyMuPDF` `REST API`
+
+---
+
+### 🏦 Gerador de guias do Banco do Brasil
+
+Sistema que processa dados de planilhas, realiza a geração automatizada de guias, coleta os documentos em PDF e envia os resultados para uma API, com controle de erros e geração de logs.
+
+**Stack:** `Python` `Selenium` `Pandas` `Excel` `Logging`
+
+---
+
+### 📊 Painel de estudos para concursos
+
+Aplicação desktop para organização de matérias, registro de sessões de estudo, acompanhamento de desempenho e visualização de estatísticas.
+
+**Stack:** `Python` `Tkinter` `SQLite` `Matplotlib`
+
+---
+
+## 🎯 Áreas de atuação
+
+* Automação de processos empresariais
+* Desenvolvimento de sistemas web personalizados
+* Integração entre plataformas e APIs
+* Sistemas de atendimento e gestão de leads
+* Desenvolvimento de produtos SaaS
+* Extração e processamento de dados
+* Robotic Process Automation — RPA
+
+---
+
+## 📈 Objetivos
+
+Atualmente, concentro meu desenvolvimento em:
+
+* Evolução e expansão do NexTurto
+* Arquiteturas SaaS multiempresa
+* Integrações com WhatsApp, Instagram e Facebook
+* Inteligência artificial aplicada a processos empresariais
+* Desenvolvimento de soluções para o mercado nacional e internacional
+
+---
+
+## 📫 Contato
+
+* **Site:** https://devturto.com/
+* **LinkedIn:** https://www.linkedin.com/in/guilherme-turto
+* **E-mail:** [devturto@gmail.com](mailto:devturto@gmail.com)
+* **WhatsApp:** +55 14 99678-1303
+
+---
+
+### Automação não é apenas executar tarefas mais rápido. É permitir que pessoas e empresas concentrem seus esforços no que realmente gera valor.
